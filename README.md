@@ -24,11 +24,7 @@
 ### Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,rust,fastapi,react,nextjs,pytorch,mongodb,aws,kubernetes,flutter,electron,githubactions&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,rust,fastapi,react,nextjs,pytorch,mongodb,aws,kubernetes,flutter,electron,githubactions&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=py,ts,rust,fastapi,react,nextjs,pytorch,mongodb,aws,kubernetes,flutter,electron,githubactions&theme=dark" />
-  </picture>
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=py,ts,rust,fastapi,react,nextjs,pytorch,mongodb,aws,kubernetes,flutter,electron,githubactions&theme=dark" />
 </div>
 
 <br />
@@ -49,7 +45,7 @@
 #### 알로카도스 · Product 개발 `2024.08 – 2026.08`
 - **Socian (Instagram DM 자동화):** Instagram Graph API 기반 대량 DM 발송 Backend(하루 약 10만 건) 및 운영 도구 개발, TossPayments 결제 연동, 월 가입자 대비 유료 구독 전환율 약 10%
 - **Socian CRM (카카오 채널 CRM):** Backend 단독 개발 및 실결제 운영, GitHub 기반 LLM Wiki 도입
-- **NEPTO (Web3 메신저 앱):** 채팅 화면 렌더링 300~400ms → 20~40ms 단축, OTA 업데이트 도입
+- **NEPTO (Web3 메신저 앱):** 채팅 화면 렌더링 300–400ms → 20–40ms 단축, OTA 업데이트 도입
 
 #### 디오비 스튜디오 · 생성형 비전 AI 연구, Product 개발 `2021.07 – 2023.06, 2024.02 – 2024.08`
 - **AI 연구 · Product 개발 리드:** 학습 데이터 선별 자동화로 전체 프레임의 약 1/60만으로 품질 유지, 실시간 영상 변환 10fps → 60fps 개선, Flutter/FastAPI 앱 및 Electron 키오스크 개발(코엑스 전시 3일간 약 1,000명 이용)
