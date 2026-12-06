@@ -3,14 +3,17 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&lines=LLM+Agent+%C2%B7+Backend+%C2%B7+Frontend+%C2%B7+Generative+Vision+AI;Python+%C2%B7+TypeScript+%C2%B7+Rust+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+PyTorch" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/-LLM%20Agent-24283b?style=flat-square&logo=probot&logoColor=7aa2f7" alt="LLM Agent" />
+  <img src="https://img.shields.io/badge/-Backend-24283b?style=flat-square&logo=fastapi&logoColor=38bdf8" alt="Backend" />
+  <img src="https://img.shields.io/badge/-Frontend-24283b?style=flat-square&logo=react&logoColor=61dafb" alt="Frontend" />
+  <img src="https://img.shields.io/badge/-Generative%20Vision%20AI-24283b?style=flat-square&logo=pytorch&logoColor=bb9af7" alt="Generative Vision AI" />
 </div>
 
-<div align="center">
+<p align="center">
   <a href="https://wo7864-portfolio.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-wo7864--portfolio.pages.dev-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-</div>
+</p>
 
 <br />
 
