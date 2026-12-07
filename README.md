@@ -21,13 +21,6 @@
   <img alt="Tech Stack" src="https://skillicons.dev/icons?i=py,ts,rust,fastapi,react,nextjs,pytorch,mongodb,aws,kubernetes,flutter,electron,githubactions&theme=dark" />
 </div>
 
-<br />
-
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wo7864&theme=tokyonight" width="49%" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wo7864&theme=tokyonight" width="49%" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2563eb,100:7c3aed&height=80&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2563eb,100:7c3aed&height=75&section=footer" width="100%" alt="Footer" />
 </div>
